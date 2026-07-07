@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/mealdb-food-recipe-app/static/css/main.1624d045.css",
-    "main.js": "/mealdb-food-recipe-app/static/js/main.916aa39d.js",
+    "main.js": "/mealdb-food-recipe-app/static/js/main.3aac5d00.js",
     "static/media/header_image.jpg": "/mealdb-food-recipe-app/static/media/header_image.1dc0f346d407fc577d16.jpg",
     "index.html": "/mealdb-food-recipe-app/index.html",
     "static/media/loader.svg": "/mealdb-food-recipe-app/static/media/loader.fa0a63c5780ec4e36c8aa3706db53def.svg",
     "main.1624d045.css.map": "/mealdb-food-recipe-app/static/css/main.1624d045.css.map",
-    "main.916aa39d.js.map": "/mealdb-food-recipe-app/static/js/main.916aa39d.js.map"
+    "main.3aac5d00.js.map": "/mealdb-food-recipe-app/static/js/main.3aac5d00.js.map"
   },
   "entrypoints": [
     "static/css/main.1624d045.css",
-    "static/js/main.916aa39d.js"
+    "static/js/main.3aac5d00.js"
   ]
 }
