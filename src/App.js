@@ -1,7 +1,7 @@
 import './App.scss';
 // react router dom
 import {
-  BrowserRouter,
+  HashRouter,
   Routes,
   Route
 } from "react-router-dom";
@@ -13,16 +13,16 @@ import Sidebar from "./components/Sidebar/Sidebar";
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Header />
       <Sidebar />
       <Routes>
-        <Route path = "/" element = {<Home />} />
-        <Route path = "/meal/:id" element = {<MealDetails />} />
-        <Route path = "/meal/category/:name" element = {<Category />} />
-        <Route path  = "*" element = {<Error />} />
+        <Route path="/" element={<Home />} />
+        <Route path="/meal/:id" element={<MealDetails />} />
+        <Route path="/meal/category/:name" element={<Category />} />
+        <Route path="*" element={<Error />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
